@@ -1,0 +1,46 @@
+# Build output
+build/
+build-*/
+Lab_Mid_Project/build/
+Lab_Mid_Project/build-*/
+
+# Qt Creator local configuration
+.qtcreator/
+Lab_Mid_Project/.qtcreator/
+*.user
+*.user.*
+CMakeLists.txt.user*
+
+# Runtime data
+Lab_Mid_Project/Database/*.txt
+!Lab_Mid_Project/Database/.gitkeep
+
+# Local assistant/editor state
+.agents/
+.codex/
+.vscode/
+.idea/
+
+# Generated binaries and intermediate files
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.app
+*.debug
+*.moc
+*.qm
+Makefile
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*~
+*.autosave
+*.swp
